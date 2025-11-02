@@ -1,0 +1,23 @@
+{
+  "name": "@infokes/backend",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun src/server.ts",
+    "build": "echo build-backend && bunx prisma generate",
+    "db:generate": "bunx prisma generate",
+    "db:push": "bunx prisma db push",
+    "db:migrate": "bunx prisma migrate dev --name init",
+    "seed": "bun prisma/seed.ts"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.4.0",
+    "@prisma/client": "^5.20.0",
+    "elysia": "^1.1.23",
+    "@infokes/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "prisma": "^5.20.0",
+    "typescript": "^5.6.2"
+  }
+}

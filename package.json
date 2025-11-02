@@ -1,0 +1,20 @@
+{
+  "name": "infokes",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/backend",
+    "apps/frontend/infokes",
+    "packages/shared-types"
+  ],
+  "scripts": {
+    "dev:backend": "bun --cwd apps/backend run dev",
+    "dev:frontend": "bun --cwd apps/frontend/infokes run dev",
+    "dev": "bun run dev:backend & bun run dev:frontend",
+    "build": "bun --cwd apps/backend run build && bun --cwd apps/frontend/infokes run build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.2"
+  }
+}
